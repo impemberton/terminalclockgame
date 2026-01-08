@@ -1,15 +1,13 @@
 from random import randint
-from canvas import Canvas
-
+from clock import Clock
 
 def main():
 
     hour = randint(1, 12)
     minute = randint(0, 59)
-    canvas = Canvas(80, 40)
-    canvas.draw_circle((40, 20), 18, 12)
-    canvas.draw_line(40, 20, 39, 25)
-    canvas.print_grid()
+    clock = Clock(18, 80, 40)
+    clock.set_clock(hour, minute)
+    clock.print_grid()
     print(f"The time is {hour:02d}:{minute:02d}")
 
     while True:

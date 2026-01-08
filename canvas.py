@@ -13,7 +13,7 @@ class Canvas:
         for line in self.grid:
             print("".join(line))
         
-    def draw_line(self, x0, y0, x1, y1):
+    def draw_line(self, x0, y0, x1, y1, char="X"):
 
         if x0 - x1 == 0:
             points = [(x0, i) for i in range(y0, y1+1)]
@@ -33,7 +33,7 @@ class Canvas:
 
 
         for x, y in points:
-            self.grid[y][x] = "X"
+            self.grid[y][x] = char
 
     def draw_circle(self, centre, radius, segments):
         aspect_ratio = self.width / self.height
