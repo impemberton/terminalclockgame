@@ -16,7 +16,11 @@ class Canvas:
     def draw_line(self, x0, y0, x1, y1, char="X"):
 
         if x0 - x1 == 0:
+            if y0 > y1:
+                x0, x1 = x1, x0
+                y0, y1 = y1, y0
             points = [(x0, i) for i in range(y0, y1+1)]
+
         else:
             gradient = (y0 - y1) / (x0 - x1)
             intercept = y0 - gradient * x0
