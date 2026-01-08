@@ -49,7 +49,6 @@ class Canvas:
 
             points.append((round(x), round(y)))
 
-        print(points)
         for i in range(len(points)):
             j = (i + 1) % len(points)
             x0, y0 = points[i]
